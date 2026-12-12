@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinetic Lens</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="blueprint-container">
+        <!-- SVG Layer for connecting lines -->
+        <svg id="svg-layer"></svg>
+
+        <!-- Header -->
+        <div class="header-overlay">
+            <h1>KINETIC LENS // SYSTEM ACTIVE</h1>
+            <div id="status-text" class="status">INITIALIZING...</div>
+        </div>
+
+        <!-- The Core (Mascot) -->
+        <div id="core-container">
+            <div class="core-ring"></div>
+            <div class="core-orb" id="mascot-orb"></div>
+        </div>
+
+        <!-- Close Button -->
+        <button id="close-btn">[CLOSE]</button>
+
+        <!-- Lens Selector -->
+        <select id="lens-select" class="tech-dropdown" style="right: 320px;">
+            <option value="Technical">TECHNICAL</option>
+            <option value="Layman">LAYMAN</option>
+        </select>
+
+        <!-- Language Selector -->
+        <select id="language-select" class="tech-dropdown">
+            <option value="en">ENGLISH</option>
+            <option value="es">ESPAÑOL</option>
+            <option value="fr">FRANÇAIS</option>
+            <option value="de">DEUTSCH</option>
+            <option value="ja">日本語</option>
+            <option value="zh">中文</option>
+        </select>
+
+        <!-- Nodes will be injected here absolutely positioned -->
+        <div id="nodes-layer"></div>
+        <div id="mermaid-layer" class="mermaid"></div>
+    </div>
+
+    <script type="module" src="overlay.js"></script>
+</body>
+
+</html>
